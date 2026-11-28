@@ -19,6 +19,7 @@
 ### Projects
 - Fake News Detection
 - Twitter Sentiment Analysis
+- https://github.com/Evasmita10/internship.git
 
 ### Currently Learning
 Machine Learning · NLP · Python
