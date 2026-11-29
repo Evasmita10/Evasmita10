@@ -18,7 +18,7 @@
 
 ### Projects
 - Fake News Detection(https://github.com/Evasmita10/fake-news-detection.git)
-- Twitter Sentiment Analysis
+- Twitter Sentiment Analysis(https://github.com/Evasmita10/twitter-sentiment-analysis.git)
 - SMS Spam Detection (https://github.com/Evasmita10/Sms-spam-detection.git)
 
 ### Currently Learning
