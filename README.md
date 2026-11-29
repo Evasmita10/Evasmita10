@@ -19,8 +19,7 @@
 ### Projects
 - Fake News Detection
 - Twitter Sentiment Analysis
-- SMS Spam Detection
-- https://github.com/Evasmita10/internship.git
+- SMS Spam Detection (https://github.com/Evasmita10/Sms-spam-detection.git)
 
 ### Currently Learning
 Machine Learning · NLP · Python
